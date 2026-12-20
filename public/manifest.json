@@ -1,0 +1,26 @@
+{
+  "name": "MasaBasi",
+  "short_name": "MasaBasi",
+  "description": "Kutu ve kart oyunu geceleri için skor, zar, yazı tura ve iddia çarkı.",
+  "lang": "tr",
+  "start_url": "/MasaBasi/",
+  "scope": "/MasaBasi/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1C1917",
+  "theme_color": "#1C1917",
+  "icons": [
+    {
+      "src": "/MasaBasi/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/MasaBasi/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,24 +1,21 @@
 {
   "expo": {
     "name": "MasaBasi",
-    "slug": "MasaBasi",
+    "slug": "masabasi",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
-    "ios": {
-      "supportsTablet": true
-    },
-    "android": {
-      "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
-    },
+    "scheme": "masabasi",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#1C1917",
+    "plugins": ["expo-router"],
     "web": {
+      "bundler": "metro",
+      "output": "static",
       "favicon": "./assets/favicon.png"
+    },
+    "experiments": {
+      "baseUrl": "/MasaBasi"
     }
   }
 }
